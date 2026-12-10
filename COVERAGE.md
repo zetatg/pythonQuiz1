@@ -1,7 +1,7 @@
 # Term coverage checklist
 
 Every term, function, method, parameter, definition and figure label from each lecture, lab and practice file (slide text, slide images, code screenshots and notebooks), with the question that covers it.
-Total: 1992 terms checked, 0 missing.
+Total: 2012 terms checked, 0 missing.
 Question numbers match the batch played with Order = "In order".
 
 ## Syllabus: sample test questions, IWS topics and course rules — 19 terms, 22 questions
@@ -240,7 +240,7 @@ Question numbers match the batch played with Order = "In order".
 | Flattening nested comprehension | Q96 |
 | List comprehension inside list comprehension | Q97 |
 
-## Lecture 3: Functions and files — 72 terms, 82 questions
+## Lecture 3: Functions and files — 76 terms, 86 questions
 
 | Term | Question |
 |---|---|
@@ -316,6 +316,10 @@ Question numbers match the batch played with Order = "In order".
 | list insert example | Q80 |
 | RU notebook: positional and keyword arguments | Q81 |
 | Keyword argument order | Q6 |
+| _make_gen generator function | Q83 |
+| short_function / equiv_anon | Q84 |
+| write_to_file try/except/else/finally | Q85 |
+| calling_things traceback | Q86 |
 
 ## Lecture 4: NumPy basics — 160 terms, 159 questions
 
@@ -625,7 +629,7 @@ Question numbers match the batch played with Order = "In order".
 | get_indexer / match | Q134 |
 | pd.value_counts(sort=False) | Q136 |
 
-## Lecture 6: Data loading, storage and file formats — 108 terms, 107 questions
+## Lecture 6: Data loading, storage and file formats — 111 terms, 110 questions
 
 | Term | Question |
 |---|---|
@@ -737,6 +741,9 @@ Question numbers match the batch played with Order = "In order".
 | CSV properties | Q105 |
 | JSON nested structures | Q105 |
 | Columnar storage (Spark, Arrow) | Q107 |
+| objectify StringIO getroot | Q108 |
+| getroot / getchildren | Q109 |
+| StringIO file-like | Q110 |
 
 ## Lecture 7: Data cleaning and preparation — 103 terms, 101 questions
 
@@ -929,7 +936,7 @@ Question numbers match the batch played with Order = "In order".
 | Table 8-1 'output' typo | Q79 |
 | how='output' error | Q80 |
 
-## Lecture 9: Plotting and visualization — 92 terms, 92 questions
+## Lecture 9: Plotting and visualization — 94 terms, 94 questions
 
 | Term | Question |
 |---|---|
@@ -1025,6 +1032,8 @@ Question numbers match the batch played with Order = "In order".
 | RU notebook: sns.histplot | Q90 |
 | RU notebook: missing value gap / outlier box | Q91 |
 | RU notebook: object-oriented interface | Q92 |
+| annotate arrowprops headwidth headlength alignment | Q93 |
+| annotate in code | Q94 |
 
 ## Lecture 10: Data aggregation and group operations — 73 terms, 74 questions
 
@@ -1463,7 +1472,7 @@ Question numbers match the batch played with Order = "In order".
 | Exercises 7-8 write/read numbers | Q33 |
 | readline end of file | Q34 |
 
-## Lab 2: Built-in data structures — 41 terms, 42 questions
+## Lab 2: Built-in data structures — 42 terms, 43 questions
 
 | Term | Question |
 |---|---|
@@ -1508,6 +1517,7 @@ Question numbers match the batch played with Order = "In order".
 | Image: Exercise 3 sample run sorted | Q40 |
 | Image: Exercise 3 List contains | Q41 |
 | Image: stop input | Q42 |
+| analyze_students | Q43 |
 
 ## Lab 3: Files — 22 terms, 22 questions
 
@@ -1662,7 +1672,7 @@ Question numbers match the batch played with Order = "In order".
 | Median fill | Q40 |
 | Feather | Q41 |
 
-## Lab 7: Combining data (concat, joins, reshaping) — 41 terms, 42 questions
+## Lab 7: Combining data (concat, joins, reshaping) — 42 terms, 44 questions
 
 | Term | Question |
 |---|---|
@@ -1707,6 +1717,7 @@ Question numbers match the batch played with Order = "In order".
 | Hierarchical index / xs | Q40 |
 | xs meaning | Q41 |
 | Image: join Venn diagram | Q42 |
+| DataFrame.from_dict / orient | Q43 |
 
 ## Lab 8: Plotting data — 32 terms, 33 questions
 
@@ -1801,7 +1812,7 @@ Question numbers match the batch played with Order = "In order".
 | Exercise 10.3.2 min length | Q50 |
 | imports-85 missing values | Q51 |
 
-## Lab 10: Time series — 61 terms, 60 questions
+## Lab 10: Time series — 65 terms, 65 questions
 
 | Term | Question |
 |---|---|
@@ -1866,8 +1877,12 @@ Question numbers match the batch played with Order = "In order".
 | Image: birthday month/day | Q58 |
 | Image: IWS Ex 4 cycle time | Q59 |
 | Image: cycle time definition | Q60 |
+| MultiIndex.from_product | Q61 |
+| to_offset | Q63 |
+| round with to_offset | Q64 |
+| infer_datetime_format | Q65 |
 
-## Practice 1: Python fundamentals and NumPy intro — 34 terms, 35 questions
+## Practice 1: Python fundamentals and NumPy intro — 35 terms, 36 questions
 
 | Term | Question |
 |---|---|
@@ -1905,6 +1920,7 @@ Question numbers match the batch played with Order = "In order".
 | shape in place | Q33 |
 | odd numbers / arithmetic / geometric | Q34 |
 | Fibonacci | Q35 |
+| say_hello | Q36 |
 
 ## Practice 3: Functions and modules — 29 terms, 29 questions
 
@@ -2035,7 +2051,7 @@ Question numbers match the batch played with Order = "In order".
 | Product add rows | Q19 |
 | Product columns | Q20 |
 
-## Practice 7: Merging data — 24 terms, 24 questions
+## Practice 7: Merging data — 25 terms, 25 questions
 
 | Term | Question |
 |---|---|
@@ -2063,8 +2079,9 @@ Question numbers match the batch played with Order = "In order".
 | merge_ordered austin houston | Q22 |
 | fill_method='ffill' | Q23 |
 | ffill meaning | Q24 |
+| from_dict default orient | Q25 |
 
-## Practice 8: Plotting with Matplotlib — 35 terms, 35 questions
+## Practice 8: Plotting with Matplotlib — 38 terms, 39 questions
 
 | Term | Question |
 |---|---|
@@ -2103,6 +2120,9 @@ Question numbers match the batch played with Order = "In order".
 | Image: kind list density | Q33 |
 | Image: tickets sold exercise | Q34 |
 | Image: GDP growth figure | Q35 |
+| DataFrame.plot signature | Q36 |
+| logx / logy / loglog | Q37 |
+| subplots layout secondary_y colormap | Q38 |
 
 ## Practice 9: Aggregation — 19 terms, 19 questions
 

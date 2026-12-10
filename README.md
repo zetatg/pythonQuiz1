@@ -2,7 +2,7 @@
 
 A Kahoot-style practice quiz for **Python for Data Analysis (SFT6503)**. Open `index.html` in a browser or visit the GitHub Pages site.
 
-**2209 questions in 39 batches:**
+**2232 questions in 39 batches:**
 
 - **Tests:** the real Midterm 1 and Endterm questions, word for word, in two variants each.
 - **Sample questions:** the course sample bank (English PDF plus the 3 extra questions only in the Russian PDF), and the syllabus's sample test questions, IWS topics and course rules.
@@ -41,38 +41,38 @@ A Kahoot-style practice quiz for **Python for Data Analysis (SFT6503)**. Open `i
 | Sample questions | Syllabus | Syllabus: sample test questions, IWS topics and course rules | 22 |
 | Lectures | Lec 1 | Lecture 1: Intro to data science. Python basics | 102 |
 | Lectures | Lec 2 | Lecture 2: Data structures and sequences | 97 |
-| Lectures | Lec 3 | Lecture 3: Functions and files | 82 |
+| Lectures | Lec 3 | Lecture 3: Functions and files | 86 |
 | Lectures | Lec 4 | Lecture 4: NumPy basics | 159 |
 | Lectures | Lec 5 | Lecture 5: Getting started with pandas | 136 |
-| Lectures | Lec 6 | Lecture 6: Data loading, storage and file formats | 107 |
+| Lectures | Lec 6 | Lecture 6: Data loading, storage and file formats | 110 |
 | Lectures | Lec 7 | Lecture 7: Data cleaning and preparation | 101 |
 | Lectures | Lec 8 | Lecture 8: Data wrangling: join, combine, reshape | 80 |
-| Lectures | Lec 9 | Lecture 9: Plotting and visualization | 92 |
+| Lectures | Lec 9 | Lecture 9: Plotting and visualization | 94 |
 | Lectures | Lec 10 | Lecture 10: Data aggregation and group operations | 74 |
 | Lectures | Lec 11 | Lecture 11: Time series | 103 |
 | Lectures | Lec 12 | Lecture 12: Time series (periods, resampling, moving windows) | 75 |
 | Lectures | Lec 13 | Lecture 13: Advanced pandas | 65 |
 | Lectures | Lec 14 | Lecture 14: Introduction to machine learning | 59 |
 | Labs | Lab 1 | Lab 1: Comprehensions; lists, tuples, sets, dicts, functions, files | 34 |
-| Labs | Lab 2 | Lab 2: Built-in data structures | 42 |
+| Labs | Lab 2 | Lab 2: Built-in data structures | 43 |
 | Labs | Lab 3 | Lab 3: Files | 22 |
 | Labs | Lab 4 | Lab 4: NumPy tasks and NumPy I/O | 21 |
 | Labs | Lab 5 | Lab 5: DataFrames | 49 |
 | Labs | Lab 6 | Lab 6: Sorting, groupby, pivot, missing values, file formats | 41 |
-| Labs | Lab 7 | Lab 7: Combining data (concat, joins, reshaping) | 42 |
+| Labs | Lab 7 | Lab 7: Combining data (concat, joins, reshaping) | 44 |
 | Labs | Lab 8 | Lab 8: Plotting data | 33 |
 | Labs | Lab 9 | Lab 9: Group by | 51 |
-| Labs | Lab 10 | Lab 10: Time series | 60 |
-| Practice | Pr 1 | Practice 1: Python fundamentals and NumPy intro | 35 |
+| Labs | Lab 10 | Lab 10: Time series | 65 |
+| Practice | Pr 1 | Practice 1: Python fundamentals and NumPy intro | 36 |
 | Practice | Pr 3 | Practice 3: Functions and modules | 29 |
 | Practice | Pr 4 | Practice 4: NumPy arrays | 33 |
 | Practice | Pr 5 | Practice 5: pandas Series | 25 |
 | Practice | Pr 6 | Practice 6: Descriptive statistics | 21 |
-| Practice | Pr 7 | Practice 7: Merging data | 24 |
-| Practice | Pr 8 | Practice 8: Plotting with Matplotlib | 35 |
+| Practice | Pr 7 | Practice 7: Merging data | 25 |
+| Practice | Pr 8 | Practice 8: Plotting with Matplotlib | 39 |
 | Practice | Pr 9 | Practice 9: Aggregation | 19 |
 | Practice | Pr 10 | Practice 10: Time series | 33 |
-| | All | All questions | 2209 |
+| | All | All questions | 2232 |
 
 ## Coverage
 
