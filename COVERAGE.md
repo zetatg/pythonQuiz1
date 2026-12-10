@@ -1,10 +1,34 @@
 # Term coverage checklist
 
 Every term, function, method, parameter, definition and figure label from each lecture, lab and practice file (slide text, slide images, code screenshots and notebooks), with the question that covers it.
-Total: 1824 terms checked, 0 missing.
+Total: 1992 terms checked, 0 missing.
 Question numbers match the batch played with Order = "In order".
 
-## Lecture 1: Intro to data science. Python basics — 102 terms, 97 questions
+## Syllabus: sample test questions, IWS topics and course rules — 19 terms, 22 questions
+
+| Term | Question |
+|---|---|
+| Open question sample | Q1 |
+| One choice sample total_costs | Q2 |
+| Multiple choice sample myList | Q4 |
+| Invalid conditional comprehension | Q6 |
+| Three question types | Q7 |
+| Midterm / Endterm weeks | Q8 |
+| Grade formula | Q9 |
+| Letter scale A- | Q11 |
+| FX / F | Q12 |
+| Attendance 20% | Q13 |
+| Late submission 50% | Q14 |
+| IWS topics | Q15 |
+| map / sorted / enumerate / zip | Q16 |
+| itertools combinations / permutations / chain / groupby | Q17 |
+| groupby consecutive | Q18 |
+| Prerequisites / postrequisite | Q19 |
+| Credits and hours | Q20 |
+| Literature | Q21 |
+| Final assessment form | Q22 |
+
+## Lecture 1: Intro to data science. Python basics — 107 terms, 102 questions
 
 | Term | Question |
 |---|---|
@@ -110,6 +134,11 @@ Question numbers match the batch played with Order = "In order".
 | range | Q94 |
 | Ternary expressions | Q95 |
 | Nested ternary grade example | Q96 |
+| RU slide: %pwd %ls %cd %who %reset %run %edit | Q66 |
+| RU slide: %time vs %%time | Q99 |
+| RU slide: %%writefile %%capture %%bash %%html | Q100 |
+| RU slide: %matplotlib inline | Q101 |
+| RU slide: %history | Q102 |
 
 ## Lecture 2: Data structures and sequences — 95 terms, 97 questions
 
@@ -211,7 +240,7 @@ Question numbers match the batch played with Order = "In order".
 | Flattening nested comprehension | Q96 |
 | List comprehension inside list comprehension | Q97 |
 
-## Lecture 3: Functions and files — 70 terms, 80 questions
+## Lecture 3: Functions and files — 72 terms, 82 questions
 
 | Term | Question |
 |---|---|
@@ -285,8 +314,10 @@ Question numbers match the batch played with Order = "In order".
 | os.remove | Q78 |
 | %pushd / %popd | Q79 |
 | list insert example | Q80 |
+| RU notebook: positional and keyword arguments | Q81 |
+| Keyword argument order | Q6 |
 
-## Lecture 4: NumPy basics — 157 terms, 156 questions
+## Lecture 4: NumPy basics — 160 terms, 159 questions
 
 | Term | Question |
 |---|---|
@@ -447,6 +478,9 @@ Question numbers match the batch played with Order = "In order".
 | Random walk pure Python | Q153 |
 | Random walk NumPy | Q154 |
 | walk.min / walk.max | Q155 |
+| Image: axis 0 / axis 1 indexing figure | Q157 |
+| Image: axis 0 rows | Q101 |
+| RU notebook: arr.sort(0) | Q159 |
 
 ## Lecture 5: Getting started with pandas — 138 terms, 136 questions
 
@@ -704,7 +738,7 @@ Question numbers match the batch played with Order = "In order".
 | JSON nested structures | Q105 |
 | Columnar storage (Spark, Arrow) | Q107 |
 
-## Lecture 7: Data cleaning and preparation — 99 terms, 97 questions
+## Lecture 7: Data cleaning and preparation — 103 terms, 101 questions
 
 | Term | Question |
 |---|---|
@@ -807,8 +841,12 @@ Question numbers match the batch played with Order = "In order".
 | str.split | Q96 |
 | str.join | Q97 |
 | str.match / str.replace / str.strip | Q85 |
+| Image: box plot Minimum/Maximum Q1-1.5IQR | Q98 |
+| Image: Q1 median Q3 IQR | Q99 |
+| IQR outlier rule | Q100 |
+| Image: outliers scatter | Q100 |
 
-## Lecture 8: Data wrangling: join, combine, reshape — 75 terms, 77 questions
+## Lecture 8: Data wrangling: join, combine, reshape — 78 terms, 80 questions
 
 | Term | Question |
 |---|---|
@@ -887,8 +925,11 @@ Question numbers match the batch played with Order = "In order".
 | pivot back and reset_index | Q75 |
 | melt value_vars | Q76 |
 | melt without id_vars | Q77 |
+| Image: Table 8-1 join types | Q78 |
+| Table 8-1 'output' typo | Q79 |
+| how='output' error | Q80 |
 
-## Lecture 9: Plotting and visualization — 89 terms, 89 questions
+## Lecture 9: Plotting and visualization — 92 terms, 92 questions
 
 | Term | Question |
 |---|---|
@@ -981,8 +1022,11 @@ Question numbers match the batch played with Order = "In order".
 | kind='box' | Q87 |
 | Box plot meaning | Q88 |
 | Bokeh and Plotly | Q89 |
+| RU notebook: sns.histplot | Q90 |
+| RU notebook: missing value gap / outlier box | Q91 |
+| RU notebook: object-oriented interface | Q92 |
 
-## Lecture 10: Data aggregation and group operations — 65 terms, 66 questions
+## Lecture 10: Data aggregation and group operations — 73 terms, 74 questions
 
 | Term | Question |
 |---|---|
@@ -1051,8 +1095,16 @@ Question numbers match the batch played with Order = "In order".
 | crosstab definition | Q64 |
 | crosstab Nationality Handedness | Q65 |
 | crosstab with lists | Q66 |
+| Image: Figure 10-1 group aggregation | Q67 |
+| Image: Figure 10-1 split apply combine | Q67 |
+| Image: Table 10-2 dropna | Q69 |
+| Image: Table 10-2 defaults | Q70 |
+| Image: Table 10-2 values/index/columns/fill_value | Q71 |
+| RU notebook: count vs size | Q72 |
+| count vs size meaning | Q73 |
+| RU notebook: qcut buckets | Q74 |
 
-## Lecture 11: Time series — 86 terms, 89 questions
+## Lecture 11: Time series — 100 terms, 103 questions
 
 | Term | Question |
 |---|---|
@@ -1142,8 +1194,22 @@ Question numbers match the batch played with Order = "In order".
 | Result UTC | Q86 |
 | Period definition (slide) | Q88 |
 | Common frequencies D M Q H | Q89 |
+| Image: %z %F %D | Q90 |
+| Image: strftime %F %D %a %A %b %B %I %p | Q91 |
+| Image: Table 11-3 %a %A %b %B | Q92 |
+| Image: Table 11-3 %c %p %x %X | Q93 |
+| Image: Table 11-4 D B H T S L U offsets | Q94 |
+| Image: Table 11-4 MonthEnd etc | Q95 |
+| Image: Table 11-4 Week / WeekOfMonth | Q96 |
+| Image: Table 11-4 anchored quarterly/annual | Q97 |
+| Image: Q-JAN vs BQ-JAN | Q98 |
+| Anchored offsets in code | Q99 |
+| Image: naive vs aware | Q100 |
+| RU notebook: shift freq Y / -3 D | Q101 |
+| RU notebook: rollforward count / resample count | Q102 |
+| RU notebook: tz_convert aware series | Q103 |
 
-## Lecture 12: Time series (periods, resampling, moving windows) — 67 terms, 67 questions
+## Lecture 12: Time series (periods, resampling, moving windows) — 75 terms, 75 questions
 
 | Term | Question |
 |---|---|
@@ -1214,8 +1280,16 @@ Question numbers match the batch played with Order = "In order".
 | User-defined moving window function | Q65 |
 | rolling apply | Q66 |
 | percentileofscore | Q67 |
+| Image: Figure 11-1 period conversion | Q68 |
+| Image: Figure 11-2 Q-DEC Q-SEP Q-FEB | Q69 |
+| Q-SEP fiscal year | Q70 |
+| Image: Table 11-5 resample args | Q71 |
+| Image: Table 11-5 closed / label | Q72 |
+| Image: Table 11-5 loffset | Q73 |
+| Image: Table 11-5 convention default | Q46 |
+| Image: Figure 11-3 closed left/right | Q75 |
 
-## Lecture 13: Advanced pandas — 63 terms, 61 questions
+## Lecture 13: Advanced pandas — 67 terms, 65 questions
 
 | Term | Question |
 |---|---|
@@ -1282,6 +1356,10 @@ Question numbers match the batch played with Order = "In order".
 | melt vs pivot | Q59 |
 | pipe(clean).pipe(transform).pipe(model) | Q60 |
 | Practical applications | Q61 |
+| Image: Table 12-1 add_categories | Q62 |
+| Image: remove_categories vs remove_unused | Q63 |
+| Image: rename / reorder / set categories | Q64 |
+| Categorical methods in code | Q65 |
 
 ## Lecture 14: Introduction to machine learning — 61 terms, 59 questions
 
@@ -1349,7 +1427,7 @@ Question numbers match the batch played with Order = "In order".
 | train_test_split | Q58 |
 | test_size | Q59 |
 
-## Lab 1: Comprehensions — 17 terms, 20 questions
+## Lab 1: Comprehensions; lists, tuples, sets, dicts, functions, files — 31 terms, 34 questions
 
 | Term | Question |
 |---|---|
@@ -1370,8 +1448,22 @@ Question numbers match the batch played with Order = "In order".
 | Challenge 2 grades >= 80 | Q18 |
 | Challenge 3 classification | Q19 |
 | Conditional expression vs filter | Q20 |
+| Alt Lab 1 Part 1 lists append/remove | Q21 |
+| List/tuple/set/dict definitions | Q22 |
+| Part 2 tuples immutable | Q23 |
+| Part 3 set union/intersection/difference | Q24 |
+| Part 4 dict add/items | Q25 |
+| Part 5 functions greet | Q26 |
+| Part 6 files write/read | Q27 |
+| Exercises 1-3 sum/avg, tuple first/last, set | Q28 |
+| Exercise 4 average grade | Q29 |
+| Exercise 5 vowels | Q30 |
+| Exercise 6 revenue | Q31 |
+| dict.get default | Q31 |
+| Exercises 7-8 write/read numbers | Q33 |
+| readline end of file | Q34 |
 
-## Lab 2: Built-in data structures — 34 terms, 34 questions
+## Lab 2: Built-in data structures — 41 terms, 42 questions
 
 | Term | Question |
 |---|---|
@@ -1409,8 +1501,15 @@ Question numbers match the batch played with Order = "In order".
 | Option 1 positives / smallest odd | Q32 |
 | Option 2 greater than neighbours | Q33 |
 | Option 2 larger than previous | Q34 |
+| Image: Exercise 1 sample run multiplication | Q35 |
+| Image: Exercise 1 division 5/10 | Q35 |
+| Image: Exercise 1 smallest fraction | Q38 |
+| Image: Exercise 2 sample run | Q39 |
+| Image: Exercise 3 sample run sorted | Q40 |
+| Image: Exercise 3 List contains | Q41 |
+| Image: stop input | Q42 |
 
-## Lab 3: Files — 18 terms, 18 questions
+## Lab 3: Files — 22 terms, 22 questions
 
 | Term | Question |
 |---|---|
@@ -1432,6 +1531,10 @@ Question numbers match the batch played with Order = "In order".
 | split() whitespace | Q16 |
 | Option 2 Task 2 readlines reverse | Q17 |
 | readlines | Q18 |
+| Image: mode table a | Q19 |
+| Image: mode table w | Q4 |
+| Image: mode table r | Q21 |
+| Image: Option 2 Task 2 Zen sample | Q22 |
 
 ## Lab 4: NumPy tasks and NumPy I/O — 21 terms, 21 questions
 
@@ -1459,7 +1562,7 @@ Question numbers match the batch played with Order = "In order".
 | stats.csv | Q20 |
 | random seed | Q21 |
 
-## Lab 5: DataFrames — 41 terms, 41 questions
+## Lab 5: DataFrames — 49 terms, 49 questions
 
 | Term | Question |
 |---|---|
@@ -1504,6 +1607,14 @@ Question numbers match the batch played with Order = "In order".
 | Subtract department average | Q39 |
 | add with fill_value | Q40 |
 | mul with fill_value | Q41 |
+| Image: DataFrame diagram rows | Q42 |
+| Image: DataFrame diagram columns | Q43 |
+| Image: diagram data | Q44 |
+| Image: Sales table Ex 1 | Q45 |
+| Image: Sales dtypes | Q46 |
+| Image: Sales2 2018 table | Q47 |
+| Image: append Sales2 axis=1 | Q47 |
+| Image: transpose / Ursula / delete 2014 | Q49 |
 
 ## Lab 6: Sorting, groupby, pivot, missing values, file formats — 41 terms, 41 questions
 
@@ -1551,7 +1662,7 @@ Question numbers match the batch played with Order = "In order".
 | Median fill | Q40 |
 | Feather | Q41 |
 
-## Lab 7: Combining data (concat, joins, reshaping) — 40 terms, 41 questions
+## Lab 7: Combining data (concat, joins, reshaping) — 41 terms, 42 questions
 
 | Term | Question |
 |---|---|
@@ -1595,8 +1706,9 @@ Question numbers match the batch played with Order = "In order".
 | student_id and year needed | Q39 |
 | Hierarchical index / xs | Q40 |
 | xs meaning | Q41 |
+| Image: join Venn diagram | Q42 |
 
-## Lab 8: Plotting data — 28 terms, 29 questions
+## Lab 8: Plotting data — 32 terms, 33 questions
 
 | Term | Question |
 |---|---|
@@ -1628,8 +1740,12 @@ Question numbers match the batch played with Order = "In order".
 | Exercise 1 data | Q27 |
 | Exercise 2 pie charts | Q28 |
 | plt.show | Q29 |
+| Image: Kazakhstan regions table | Q30 |
+| Image: capitals | Q31 |
+| Image: table columns | Q32 |
+| Image: Exercise 2 plt.pie | Q33 |
 
-## Lab 9: Group by — 39 terms, 39 questions
+## Lab 9: Group by — 51 terms, 51 questions
 
 | Term | Question |
 |---|---|
@@ -1672,8 +1788,20 @@ Question numbers match the batch played with Order = "In order".
 | isin makers | Q37 |
 | crosstab with drive_wheels | Q38 |
 | Exercise 9 rollercoaster filter | Q39 |
+| Exercise 8 holidays pivot | Q40 |
+| Exercise 8.1-8.3 plane filters | Q41 |
+| Pivot averages rows | Q42 |
+| Berlin coach / Paris train | Q43 |
+| Exercise 9 rollercoaster | Q44 |
+| Rollercoaster columns | Q45 |
+| Exercise 10.1 crosstab body styles | Q46 |
+| Exercise 10.1.2 curb weight | Q47 |
+| Exercise 10.2 drive wheels / mercedes | Q48 |
+| mercedes spelling | Q49 |
+| Exercise 10.3.2 min length | Q50 |
+| imports-85 missing values | Q51 |
 
-## Lab 10: Time series — 46 terms, 45 questions
+## Lab 10: Time series — 61 terms, 60 questions
 
 | Term | Question |
 |---|---|
@@ -1723,6 +1851,21 @@ Question numbers match the batch played with Order = "In order".
 | r.agg list | Q43 |
 | Exercise 1 last two actions | Q44 |
 | Exercise 2 projects | Q45 |
+| Image: datetime properties table dayofweek | Q46 |
+| Image: properties dayofyear/quarter/days_in_month/is_* | Q47 |
+| Image: date / time / timetz | Q48 |
+| Image: dayofyear / weekofyear | Q49 |
+| Image: quarter | Q50 |
+| Image: is_*_start/end | Q51 |
+| Image: microsecond / nanosecond | Q9 |
+| Image: Exercise 1 users table | Q53 |
+| Image: user 4 NULL | Q54 |
+| Image: Exercise 2 projects desired output | Q55 |
+| Image: consecutive tasks rule | Q56 |
+| Image: IWS Ex 3 attendance birthday | Q57 |
+| Image: birthday month/day | Q58 |
+| Image: IWS Ex 4 cycle time | Q59 |
+| Image: cycle time definition | Q60 |
 
 ## Practice 1: Python fundamentals and NumPy intro — 34 terms, 35 questions
 
@@ -1763,7 +1906,7 @@ Question numbers match the batch played with Order = "In order".
 | odd numbers / arithmetic / geometric | Q34 |
 | Fibonacci | Q35 |
 
-## Practice 3: Functions and modules — 21 terms, 21 questions
+## Practice 3: Functions and modules — 29 terms, 29 questions
 
 | Term | Question |
 |---|---|
@@ -1788,6 +1931,14 @@ Question numbers match the batch played with Order = "In order".
 | Exercise 3 recursive | Q19 |
 | Russian peasant idea | Q20 |
 | Exercise 1 geometry | Q21 |
+| Image: Ex 1 rectangle sample | Q22 |
+| Image: Ex 1 circle area = circumference | Q23 |
+| Image: Ex 1 right triangle | Q24 |
+| Image: Ex 1 polygon | Q25 |
+| Image: calling card sample run 24 | Q26 |
+| Image: 8 × 38 worked example | Q27 |
+| Image: recursive definition odd | Q28 |
+| Image: recursive definition even | Q28 |
 
 ## Practice 4: NumPy arrays — 33 terms, 33 questions
 
@@ -1827,7 +1978,7 @@ Question numbers match the batch played with Order = "In order".
 | Exercise 4 myarray4 | Q32 |
 | array_split | Q33 |
 
-## Practice 5: pandas Series — 23 terms, 23 questions
+## Practice 5: pandas Series — 25 terms, 25 questions
 
 | Term | Question |
 |---|---|
@@ -1854,8 +2005,10 @@ Question numbers match the batch played with Order = "In order".
 | Exercise 2 Vowels | Q21 |
 | Exercise 3 | Q22 |
 | Rename MTseries | Q23 |
+| Image: seriesA + seriesB table NaN | Q24 |
+| Image: add fill_value=0 table | Q25 |
 
-## Practice 6: Descriptive statistics — 19 terms, 19 questions
+## Practice 6: Descriptive statistics — 22 terms, 21 questions
 
 | Term | Question |
 |---|---|
@@ -1877,7 +2030,10 @@ Question numbers match the batch played with Order = "In order".
 | describe | Q16 |
 | aggregate list / axis=1 | Q17 |
 | Product exercise | Q18 |
-| loc[len(df)] add row | Q19 |
+| loc[len(df)] add row | Q21 |
+| Image: Product table | Q18 |
+| Product add rows | Q19 |
+| Product columns | Q20 |
 
 ## Practice 7: Merging data — 24 terms, 24 questions
 
@@ -1908,7 +2064,7 @@ Question numbers match the batch played with Order = "In order".
 | fill_method='ffill' | Q23 |
 | ffill meaning | Q24 |
 
-## Practice 8: Plotting with Matplotlib — 23 terms, 23 questions
+## Practice 8: Plotting with Matplotlib — 35 terms, 35 questions
 
 | Term | Question |
 |---|---|
@@ -1935,8 +2091,20 @@ Question numbers match the batch played with Order = "In order".
 | Box plot elements | Q21 |
 | Histogram bins | Q22 |
 | product_price map | Q23 |
+| Image: pyplot functions table | Q24 |
+| Image: savefig / legend | Q25 |
+| Image: markers point pixel circle square | Q26 |
+| Image: triangle markers | Q27 |
+| Image: tri / octagon markers | Q28 |
+| Image: pentagon / plus / star / hexagon | Q29 |
+| markers in code | Q6 |
+| Image: X11 vs xkcd colours | Q31 |
+| named colours to_hex | Q32 |
+| Image: kind list density | Q33 |
+| Image: tickets sold exercise | Q34 |
+| Image: GDP growth figure | Q35 |
 
-## Practice 9: Aggregation — 18 terms, 18 questions
+## Practice 9: Aggregation — 19 terms, 19 questions
 
 | Term | Question |
 |---|---|
@@ -1958,8 +2126,9 @@ Question numbers match the batch played with Order = "In order".
 | Exercises 1-5 sums | Q16 |
 | nunique salesmen | Q17 |
 | Exercise check | Q18 |
+| Image: orders table | Q19 |
 
-## Practice 10: Time series — 29 terms, 29 questions
+## Practice 10: Time series — 33 terms, 33 questions
 
 | Term | Question |
 |---|---|
@@ -1992,3 +2161,7 @@ Question numbers match the batch played with Order = "In order".
 | Task 6 periods | Q27 |
 | Task 7 rolling vs ewm | Q28 |
 | ewm faster | Q29 |
+| Image: concepts table date times | Q30 |
+| Image: creation methods | Q31 |
+| Image: date offsets no array class | Q32 |
+| to_timedelta / timedelta_range | Q33 |
